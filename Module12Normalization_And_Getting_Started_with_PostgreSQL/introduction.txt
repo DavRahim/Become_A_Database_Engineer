@@ -1,0 +1,53 @@
+আসসালামু আলাইকুম সবাইকে!
+
+
+
+আজ থেকে শুরু হচ্ছে Mission 3: BECOME A DATABASE ENGINEER-এর নতুন মডিউল, Module 12: Normalization & Getting Started with PostgreSQL! এই মডিউলে ১১ টি ভিডিও আছে।
+
+
+
+এই মিশনে কী আছে:
+
+আগের মডিউলে আমরা Database Fundamentals, Keys আর ER Diagram শিখেছি। এখন আমরা সেই ডিজাইন করা ডেটাকে আরও গোছানো করবো এবং প্রথমবার একটা real database system, PostgreSQL, হাতে-কলমে ব্যবহার করবো।
+
+
+
+এই মডিউলে আমরা যা শিখবো:
+
+Data Anomalies কী এবং তাদের ধরন (Insertion, Update, Deletion Anomaly), আর খারাপ ডিজাইন কীভাবে ডেটায় সমস্যা তৈরি করে
+Normalization কী এবং Functional Dependency কীভাবে কাজ করে
+1NF, 2NF আর 3NF ধাপে ধাপে, সহজ উদাহরণসহ
+Many-to-Many Relationship কীভাবে Junction Table দিয়ে সমাধান করতে হয়
+Junction Table যোগ করে ER Diagram আপডেট করা
+PostgreSQL কী এবং কেন এটা এত জনপ্রিয়
+PostgreSQL Install করা এবং psql CLI ঘুরে দেখা
+প্রয়োজনীয় Postgres Command এবং psql কে PATH-এ যোগ করা
+
+
+কেন এটা গুরুত্বপূর্ণ:
+
+Real project-এ ডেটা ঠিকভাবে সাজানো না থাকলে একই তথ্য বারবার জমা হয়, আপডেট করতে গিয়ে ভুল হয় আর ডেটা অসঙ্গত হয়ে যায়। Normalization শেখা মানে এই সমস্যা শুরুতেই আটকানোর দক্ষতা অর্জন করা। আর PostgreSQL হলো industry-তে সবচেয়ে বহুল ব্যবহৃত database-গুলোর একটি।
+
+
+
+সামনে এই মডিউল কোথায় কাজে লাগবে:
+
+পরের মডিউলগুলোতে PostgreSQL-এ table বানানো ও SQL query লেখায়
+নিজের project-এর database schema ডিজাইন করার সময়
+Backend project-এ database যুক্ত করার সময়
+Interview-তে Normalization ও database design-এর প্রশ্নে
+
+
+এখন থেকে কীভাবে শিখবেন:
+
+Normalization-এর উদাহরণগুলো নিজে খাতায় এঁকে বা লিখে অনুশীলন করুন
+প্রতিটা Normal Form-এর মূল নিয়মটা আগে বুঝুন, তারপর উদাহরণে প্রয়োগ করুন
+PostgreSQL Install করে ভিডিওর সাথে সাথে command গুলো নিজে চালান
+কোথাও আটকে গেলে ২০-৩০ মিনিট নিজে চেষ্টা করুন, তারপর support-এ জিজ্ঞেস করুন
+
+
+ডেটাবেস ডিজাইনের ভিত্তি এই মডিউলেই শক্ত হবে। একটু ধৈর্য ধরে প্র্যাকটিস করলে এই বিষয়গুলো খুব সহজ লাগবে। চলো শুরু করি!
+
+
+12345-password
+5432-prot

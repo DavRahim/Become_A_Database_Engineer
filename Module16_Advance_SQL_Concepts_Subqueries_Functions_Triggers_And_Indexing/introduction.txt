@@ -1,0 +1,48 @@
+আসসালামু আলাইকুম সবাইকে!
+
+
+
+আজ আমরা Mission 3: BECOME A DATABASE ENGINEER-এর শেষ মডিউলে পৌঁছে গেছি, Module 16: Advance SQL Concepts: Subqueries, Functions, Triggers & Indexing! এই মডিউলে ১১ টি ভিডিও আছে।
+
+
+
+এই মিশনে কী আছে:
+
+এই মিশনে আমরা PostgreSQL দিয়ে table, constraints, filtering, grouping আর join শিখে এসেছি। এই শেষ মডিউলে আমরা সেই জ্ঞান কাজে লাগিয়ে আরও উন্নত SQL এর দিকে যাবো। মেন্টরের সাথে হাতে-কলমে practice করবো, তারপর subquery, function, procedure, trigger আর indexing শিখবো।
+
+
+
+এই মডিউলে আমরা যা শিখবো:
+
+মেন্টরের সাথে তিনটি পার্টে SQL practice করা
+Subquery দিয়ে এক query-র ভেতরে আরেকটি query চালানো
+SQL Function কী এবং কীভাবে লিখতে হয়
+Stored Procedure এর দুটি উদাহরণ
+Trigger কী, এবং নিজে Trigger লেখা
+Indexing দিয়ে query দ্রুত করা
+মিশনের কনক্লুশন
+
+
+কেন এটা গুরুত্বপূর্ণ:
+
+বাস্তব প্রজেক্টে শুধু সাধারণ SELECT দিয়ে কাজ হয় না। জটিল শর্তে data আনতে subquery লাগে, বারবার ব্যবহৃত logic রাখতে function ও procedure লাগে, আর কোনো ঘটনা ঘটলে নিজে নিজে কাজ চালাতে trigger লাগে। data বেশি হলে query ধীর হয়ে যায়, তখন indexing ঠিকঠাক বুঝলে অ্যাপের গতি অনেক বাড়ানো যায়।
+
+
+
+সামনে এই মডিউল কোথায় কাজে লাগবে:
+
+পরের মিশনে backend ও database নিয়ে বড় প্রজেক্ট বানানোর সময়
+Performance সমস্যা খুঁজে বের করে ঠিক করতে
+Business logic database লেভেলে রাখতে হলে function, procedure ও trigger-এ
+ইন্টারভিউতে subquery ও indexing নিয়ে প্রশ্নের উত্তর দিতে
+
+
+এখন থেকে কীভাবে শিখবেন:
+
+মেন্টরের সাথে practice ভিডিওগুলোতে পজ দিয়ে আগে নিজে query লিখার চেষ্টা করুন
+প্রতিটি function, procedure ও trigger নিজের PostgreSQL-এ লিখে চালিয়ে দেখুন
+Index দেওয়ার আগে ও পরে query-র সময় তুলনা করে দেখুন
+কোনো সমস্যায় আটকে গেলে ২০-৩০ মিনিট নিজে চেষ্টা করুন, তারপর সাপোর্টে জানান
+
+
+এই মডিউল শেষ করলে আপনি শুধু data আনতে নয়, database কে স্মার্টভাবে চালাতেও পারবেন। মিশনের শেষ ধাপে এসে গেছেন, ধৈর্য ধরে শেষ করুন। আপনারা পারবেন!
